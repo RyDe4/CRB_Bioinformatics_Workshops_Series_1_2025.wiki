@@ -1,0 +1,1 @@
+You can open a command line interface to any of the OSC clusters using OnDemand by clicking on the "Clusters" tab and selecting the cluster you want to work on.
