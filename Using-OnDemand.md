@@ -4,3 +4,5 @@ OnDemand is graphical user interface for interacting with OSC clusters within yo
 
 Once you are logged in to OnDemand, you can see all of the main directories you have access to by clicking on the "Files" tab on the top left.
 [[images/files_tab_ondemand.png]]
+
+You can see the path to your current directory at the top of the files GUI. 
