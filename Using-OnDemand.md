@@ -11,4 +11,4 @@ Once you are logged in to OnDemand, you can see all of the main directories you 
 
 You can see the path to your current directory at the top of the files GUI. 
 
-[[images/file_gui_2.png]]
+[[images/files_gui_1.png]]
