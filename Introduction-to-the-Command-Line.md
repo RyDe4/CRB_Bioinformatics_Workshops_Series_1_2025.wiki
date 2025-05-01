@@ -1,6 +1,6 @@
 ## Set up your Workspace and Obtain a GTF File
 
-1. Create a new directory called "<your username>_CRB_workshops" using the `mkdir` command. You can use the man command followed by the program you want to use to open the manual that program/command. ex: `man mkdir`.
+1. Create a new directory called "\<your username\>_CRB_workshops" using the `mkdir` command. You can use the man command followed by the program you want to use to open the manual that program/command. ex: `man mkdir`.
 2. We can move up and down the manual page using the arrow keys, and exit by pressing q.
 3. Change your working directory to the "CRB_workshops" directory with the `cd` command. Now, if you use the `pwd` command, you should see that your current working directory is the "CRB_workshops" directory.
 4. Within the "CRB_workshops" directory, create another directory called "annotation_files", and change into this directory.
