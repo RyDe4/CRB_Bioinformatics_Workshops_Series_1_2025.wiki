@@ -1,2 +1,2 @@
-[Introduction to the Command Line](https://github.com/RyDe4/CRB_Bioinformatics_Workshops_Series_1_2025/wiki/Introduction-to-the-Command-Line)
+[Introduction to the Command Line](https://github.com/RyDe4/CRB_Bioinformatics_Workshops_Series_1_2025/wiki/Introduction-to-the-Command-Line)  
 [Using OnDemand](https://github.com/RyDe4/CRB_Bioinformatics_Workshops_Series_1_2025/wiki/Using-OnDemand)
